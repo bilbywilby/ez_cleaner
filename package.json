@@ -1,0 +1,26 @@
+{
+  "name": "ez-cleaner",
+  "version": "2.6.1",
+  "description": "High-Throughput URL Sanitization Engine",
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "lint:re2": "node scripts/check-re2-compliance.js",
+    "validate:schema": "node scripts/validate-schema.js",
+    "dev": "npx serve demo/",
+    "build": "npx html-minifier --collapse-whitespace --remove-comments --minify-css true --minify-js true -o demo/index.min.html demo/index.html",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d demo"
+  },
+  "keywords": ["url-sanitizer", "tracker-blocker", "privacy", "re2", "fixupxer"],
+  "author": "bilbywilby & Carter the Duck",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bilbywilby/ez_cleaner.git"
+  },
+  "devDependencies": {
+    "serve": "^14.0.0",
+    "html-minifier": "^4.0.0",
+    "gh-pages": "^6.0.0"
+  }
+}
